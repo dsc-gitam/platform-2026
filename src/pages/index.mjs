@@ -1,5 +1,6 @@
 import { site, updates, events, domains, achievements, gallery, team, roadmap, typeLabels } from '../data/site.mjs';
-import { recruitmentEnds } from '../data/calendar.mjs';
+import { launchDate, recruitmentEnds } from '../data/calendar.mjs';
+import { recruitmentCard } from '../sections/recruitment.mjs';
 import { legacyStory, milestoneStrip, legacyGallery, legacyStories, lightbox } from '../sections/legacy.mjs';
 import { icon } from '../icons.mjs';
 import { findSection } from '../sections/find.mjs';
@@ -9,7 +10,7 @@ import { speakerPills, socialLinks, fmtDate, arrow, dateParts, esc, photo, avata
 const latest = [...updates].sort((a, b) => (b.pinned - a.pinned) || b.date.localeCompare(a.date)).slice(0, 3);
 const up = events.filter(e => e.status === 'upcoming').slice(0, 3);
 // The big tile: the next event when there is one; until then, the recruitment drive (closes 30 December).
-const rec = dateParts(recruitmentEnds);
+const start = dateParts(launchDate);
 const recruiting = new Date().toISOString().slice(0, 10) <= recruitmentEnds; // the daily rebuild flips this off after the deadline
 const nextTile = up[0] ? `<a class="bt bt-event js-register" data-id="${up[0].id}" href="events.html#${up[0].id}" data-ticket-event="${up[0].id}" data-ticket-date="${up[0].date}">
         <span class="bt-label">Next up</span>
@@ -24,15 +25,13 @@ const nextTile = up[0] ? `<a class="bt bt-event js-register" data-id="${up[0].id
         <span class="bt-go pill">See the calendar ${arrow}</span>
       </a>` : `<a class="bt bt-event" href="join.html">
         <span class="bt-label">Recruitments open</span>
-        <div class="bt-date"><b>${rec.d}</b><span>${rec.mon}</span></div>
-        <h2>Applications close ${rec.d} ${rec.mon}</h2>
+        <div class="bt-date"><b>${start.d}</b><span>${start.mon}</span></div>
+        <h2>Core Team Applications open</h2>
         <p>Member, volunteer or core team · closes <span data-countdown="${recruitmentEnds}">closing soon</span></p>
         <span class="bt-go pill">Apply now ${arrow}</span>
       </a>`;
-const emptyUp = `<div class="card c-blue reveal" style="display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-      <div><h3 style="margin:0 0 4px">Our first events are being scheduled</h3><p style="margin:0">The whole 2026–27 calendar is already mapped out: workshop tracks, discussion rooms, hackathons and Infinite 2027.</p></div>
-      <a class="btn btn-ink" href="events.html#calendar">See the calendar ${arrow}</a>
-    </div>`;
+const emptyUp = recruitmentCard + `
+    <p class="reveal"><a class="link" href="events.html#calendar">See the full 2026–27 calendar →</a></p>`;
 const marquee = domains.map((d, i) => `<span style="--c:var(--${['blue', 'red', 'yellow', 'green'][i % 4]})">${esc(d.name)}</span>`).join('');
 
 const body = `
