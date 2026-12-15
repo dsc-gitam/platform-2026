@@ -15,5 +15,5 @@ export const recruitmentCard = !recruiting ? '' : `
     <p>The first event of the reboot. Apply for the core team, or join as a member or volunteer, and be part of the first batch that shapes the club.</p>
     <div class="ev-tags"><span class="chip green">Free</span><span class="chip">All branches</span><span class="chip">Beginner friendly</span></div>
   </div>
-  <div class="ev-act"><a class="btn btn-ink" href="join.html">Apply now ${arrow}</a><div class="seats"><span>Open until ${recEnd.d} ${recEnd.mon}</span></div></div>
+  <div class="ev-act"><a class="btn btn-ink" href="join.html#core">Apply now ${arrow}</a><div class="seats"><span>Open until ${recEnd.d} ${recEnd.mon}</span></div></div>
 </article>`;

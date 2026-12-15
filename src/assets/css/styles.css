@@ -1032,3 +1032,9 @@ input[type="checkbox"], input[type="radio"] { width: auto; flex: none; }
 .cd-blocks section { background: var(--white); border: 2px solid var(--ink); border-radius: var(--r-sm); padding: 12px 16px; }
 .cd-blocks h4 { margin: 0 0 6px; font-size: 1rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .cd-blocks ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: .95rem; } .cd-blocks li { overflow-wrap: anywhere; }
+
+/* Course events: range date block and the day-by-day timeline strip */
+.date-block.range b { font-size: 1.55rem; white-space: nowrap; } .date-block.range { min-width: 74px; }
+.course-strip { margin: 4px 0 10px; display: grid; gap: 8px; justify-items: start; }
+.cs-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.cs-days .chip { text-decoration: none; }

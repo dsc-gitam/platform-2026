@@ -1,5 +1,5 @@
 import { events, typeLabels, site } from '../data/site.mjs';
-import { courses, courseDates, coursePage } from '../data/courses.mjs';
+import { courseSpan, dateBlock, courseTimeline } from '../sections/course.mjs';
 import { recruitmentCard } from '../sections/recruitment.mjs';
 import { academicCalendar } from '../sections/calendar.mjs';
 import { registerModal } from '../sections/register.mjs';
@@ -8,16 +8,13 @@ import { speakerRow, eventPage, esc, dateParts, fmtDate, pageHero, ctaBand, arro
 const upcoming = events.filter(e => e.status === 'upcoming');
 const past = events.filter(e => e.status === 'past');
 
-// Multi-day courses show their date range and link to the day-by-day curriculum page.
-const spanOf = (e) => { const c = courses[e.id]; if (!c) return null; const ds = courseDates(e.id), a = dateParts(ds[0]), z = dateParts(ds[ds.length - 1]); return `${a.d}${a.mon === z.mon ? '' : ' ' + a.mon}–${z.d} ${z.mon} · ${ds.length} sessions`; };
-
-const card = (e) => { const d = dateParts(e.date); const span = spanOf(e); return `
+const card = (e) => { const span = courseSpan(e); return `
 <article class="card event c-${e.color} reveal" id="${e.id}" data-type="${e.type}">
-  <div class="date-block"><b>${d.d}</b><span>${d.mon} ${d.y}</span></div>
+  ${dateBlock(e)}
   <div>
-    <div class="ev-meta"><span class="chip ${e.color}">${typeLabels[e.type]}</span><span>${span || fmtDate(e.date)}</span>${span ? '' : `<span>${e.time}${e.end && e.end !== e.time ? '–' + e.end : ' → next day'}</span>`}<span>${esc(e.venue)}</span></div>
+    <div class="ev-meta"><span class="chip ${e.color}">${typeLabels[e.type]}</span><span>${span ? span.text : fmtDate(e.date)}</span><span>${e.time}${e.end && e.end !== e.time ? '–' + e.end : ' → next day'}${span ? ' daily' : ''}</span><span>${esc(e.venue)}</span></div>
     <h3>${esc(e.title)}</h3>
-    <p>${esc(e.blurb)}</p>${span ? `<p style="margin-top:-4px"><a class="link" href="${coursePage(e.id)}">See the day-by-day curriculum →</a></p>` : ''}
+    <p>${esc(e.blurb)}</p>${courseTimeline(e)}
     ${speakerRow(e.speakers, e.speakerLabel)}
     <div class="ev-tags">${e.tags.map(t => `<span class="chip">${esc(t)}</span>`).join('')}${e.free ? '<span class="chip green">Free</span>' : ''}</div>
   </div>

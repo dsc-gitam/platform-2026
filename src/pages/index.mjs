@@ -1,6 +1,7 @@
 import { site, updates, events, domains, achievements, gallery, team, roadmap, typeLabels } from '../data/site.mjs';
 import { launchDate, recruitmentEnds } from '../data/calendar.mjs';
 import { recruitmentCard, recruiting } from '../sections/recruitment.mjs';
+import { dateBlock, courseTimeline } from '../sections/course.mjs';
 import { legacyStory, milestoneStrip, legacyGallery, legacyStories, lightbox } from '../sections/legacy.mjs';
 import { icon } from '../icons.mjs';
 import { findSection } from '../sections/find.mjs';
@@ -23,7 +24,7 @@ const eventTile = up[0] ? `<a class="bt bt-event js-register" data-id="${up[0].i
         <p>Workshops, discussion rooms, hackathons and Infinite 2027.</p>
         <span class="bt-go pill">See the calendar ${arrow}</span>
       </a>`;
-const recruitTile = `<a class="bt bt-event" href="join.html">
+const recruitTile = `<a class="bt bt-event" href="join.html#core">
         <span class="bt-label">Recruitments open</span>
         <div class="bt-date"><b>${start.d}</b><span>${start.mon}</span></div>
         <h2>Core Team Applications open</h2>
@@ -96,10 +97,11 @@ const body = `
     ${recruitmentCard}
     ${up.map(e => { const d = dateParts(e.date); return `
     <article class="card event c-${e.color} reveal">
-      <div class="date-block"><b>${d.d}</b><span>${d.mon}</span></div>
+      ${dateBlock(e, false)}
       <div>
         <div class="ev-meta"><span class="chip ${e.color}">${typeLabels[e.type]}</span><span>${e.time} · ${esc(e.venue)}</span></div>
         <h3>${esc(e.title)}</h3><p>${esc(e.blurb)}</p>
+        ${courseTimeline(e)}
         ${speakerPills(e.speakers)}
       </div>
       <div class="ev-act"><a class="btn btn-ink btn-sm js-register" data-id="${e.id}" href="events.html#${e.id}" data-ticket-event="${e.id}" data-ticket-date="${e.date}">Register ${arrow}</a></div>
