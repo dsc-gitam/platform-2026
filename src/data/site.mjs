@@ -148,27 +148,27 @@ export const stories = [
 
 // Key moments & milestones — shown in the Legacy sections.
 export const milestones = [
-  { id: 'm1', year: '2022', color: 'yellow', label: 'First meetup: 12 students, one projector', size: 'sq' },
-  { id: 'm2', year: '2023', color: 'green', label: 'First hackathon winners', size: 'sq' },
-  { id: 'm3', year: '2024', color: 'red', label: 'Google Cloud Study Jam cohort', size: 'sq' },
-  { id: 'm4', year: '2025', color: 'blue', label: 'DevFest GITAM main stage', size: 'sq' },
-  { id: 'm5', year: '2025', color: 'yellow', label: 'Demo day: 20 projects shipped', size: 'sq' }
+  { id: 'm1', year: '2022', color: 'yellow', label: 'DevFest 22: the whole crew', size: 'sq', src: 'assets/gallery/devfest22-group.jpg' },
+  { id: 'm2', year: '2022', color: 'green', label: 'DevFest 22 main stage', size: 'sq', src: 'assets/gallery/devfest22-stage.jpg' },
+  { id: 'm3', year: '2024', color: 'red', label: 'WOW 24: our first flagship event', size: 'sq', src: 'assets/gallery/wow24-team.jpg' },
+  { id: 'm4', year: '2024', color: 'blue', label: 'WOW 24 organisers', size: 'sq', src: 'assets/gallery/wow24-selfie.jpg' },
+  { id: 'm5', year: '2025', color: 'yellow', label: 'DevFest 2025, Vizag', size: 'sq', src: 'assets/gallery/devfest25-group.jpg' }
 ];
 
 // Everyday moments — shown in the Gallery (different from the milestones above).
 export const gallery = [
-  { id: 'g1', color: 'red', label: 'Android workshop', size: 'tall' },
-  { id: 'g2', color: 'yellow', label: 'Hackathon at 3 a.m.', size: 'wide' },
-  { id: 'g3', color: 'green', label: 'Pair programming in the lab', size: 'sq' },
-  { id: 'g4', color: 'blue', label: 'Pizza break', size: 'sq' },
-  { id: 'g5', color: 'red', label: 'Whiteboard brainstorm', size: 'wide' },
-  { id: 'g6', color: 'green', label: 'Study jam crew', size: 'tall' },
-  { id: 'g7', color: 'yellow', label: 'Speaker Q&A', size: 'sq' },
-  { id: 'g8', color: 'blue', label: 'Swag & stickers', size: 'sq' },
-  { id: 'g9', color: 'green', label: 'Volunteer crew', size: 'sq' },
-  { id: 'g10', color: 'red', label: 'Quiz night', size: 'wide' },
-  { id: 'g11', color: 'blue', label: 'Debugging together', size: 'sq' },
-  { id: 'g12', color: 'yellow', label: 'Team photo', size: 'sq' }
+  { id: 'g1', color: 'red', label: 'Heads down, building', size: 'tall', src: 'assets/gallery/late-night-coding.jpg' },
+  { id: 'g2', color: 'yellow', label: 'A packed hall', size: 'wide', src: 'assets/gallery/packed-hall.jpg' },
+  { id: 'g3', color: 'green', label: 'Pair programming', size: 'sq', src: 'assets/gallery/pair-programming.jpg' },
+  { id: 'g4', color: 'blue', label: 'Hardware demo', size: 'sq', src: 'assets/gallery/hardware-demo.jpg' },
+  { id: 'g5', color: 'red', label: 'The crew', size: 'wide', src: 'assets/gallery/crew-photo.jpg' },
+  { id: 'g6', color: 'green', label: 'Discussion room', size: 'tall', src: 'assets/gallery/discussion-room.jpg' },
+  { id: 'g7', color: 'yellow', label: 'Exploring the Google AI suite', size: 'sq', src: 'assets/gallery/google-ai-suite.jpg' },
+  { id: 'g8', color: 'blue', label: 'Christmas hack table', size: 'sq', src: 'assets/gallery/christmas-hack-table.jpg' },
+  { id: 'g9', color: 'green', label: 'Lighting the lamp', size: 'sq', src: 'assets/gallery/lamp-lighting.jpg' },
+  { id: 'g10', color: 'red', label: 'Team photo', size: 'wide', src: 'assets/gallery/big-group.jpg' },
+  { id: 'g11', color: 'blue', label: 'Live demo walk-through', size: 'sq', src: 'assets/gallery/live-demo.jpg' },
+  { id: 'g12', color: 'yellow', label: 'Volunteers at the desk', size: 'sq', src: 'assets/gallery/volunteer-desk.jpg' }
 ];
 
 export const roadmap = [

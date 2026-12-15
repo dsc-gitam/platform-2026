@@ -17,15 +17,15 @@ export const legacyStory = (tint = false) => `
   </div>
 </section>`;
 
-export const milestoneStrip = () => `<div class="gallery-strip milestones reveal">${milestones.map(m => photo(m.year + ' · ' + m.label, m.color).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}</div>`;
+export const milestoneStrip = () => `<div class="gallery-strip milestones reveal">${milestones.map(m => photo(m.year + ' · ' + m.label, m.color, '', m.src).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}</div>`;
 
 export const legacyMilestones = (tint = false) => `
 <section class="section${tint ? ' tint' : ''}" id="milestones">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow"><i class="dot"></i>Milestones ${sample('Photos coming')}</p>
+      <p class="eyebrow"><i class="dot"></i>Milestones</p>
       <h2>The moments that <span class="hl">mattered</span>.</h2>
-      <p>The firsts, the wins and the nights people still talk about. Click a photo to enlarge.</p>
+      <p>From DevFest 22 to WOW 24 and DevFest 2025, the events people still talk about. Click a photo to enlarge.</p>
     </div>
     ${milestoneStrip()}
   </div>
@@ -35,12 +35,12 @@ export const legacyGallery = (tint = true) => `
 <section class="section${tint ? ' tint' : ''}" id="gallery">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow"><i class="dot"></i>Gallery ${sample('Photos coming')}</p>
+      <p class="eyebrow"><i class="dot"></i>Gallery</p>
       <h2>Everything else, <span class="hl">in frames</span>.</h2>
-      <p>The workshops, late nights and in-between moments. Click any photo to enlarge. We'll replace these with real shots from past events.</p>
+      <p>The workshops, late nights and in-between moments. Click any photo to enlarge.</p>
     </div>
     <div class="gallery reveal">
-      ${gallery.map(g => photo(g.label, g.color, g.size).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}
+      ${gallery.map(g => photo(g.label, g.color, g.size, g.src).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}
     </div>
   </div>
 </section>`;
