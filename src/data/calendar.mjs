@@ -2,7 +2,7 @@
 // Source: "GDG AY Calendar 2026-2027" (month grids; colour = track, every marked day = one 2-hour session).
 // Dates are ISO strings (YYYY-MM-DD), grouped by track; the track definitions below give each one a label and colour.
 
-export const launchDate = '2026-12-14';        // the club relaunches
+export const launchDate = '2026-12-14';        // the club relaunches, and recruitments (the first event) open the same day
 export const recruitmentEnds = '2026-12-30';   // recruitments close at the end of this day
 
 export const calendarTracks = {
@@ -35,9 +35,8 @@ export const calendarDays = {
 
 // Headline dates shown above the month grids (the tracks and sessions are derived from calendarDays).
 export const keyDates = [
-  { date: '2026-12-14', label: 'Club launch', color: 'blue' },
+  { date: '2026-12-14', end: '2026-12-30', label: 'Recruitments (first event)', color: 'blue', note: 'Open from the club launch on 14 Dec' },
   { date: '2026-12-24', label: 'Christmas event', color: 'green' },
-  { date: '2026-12-30', label: 'Recruitments close', color: 'red', note: 'Apply as a member, volunteer or core team' },
   { date: '2027-02-20', end: '2027-02-21', label: 'TechSprint hackathon', color: 'yellow', note: 'Organised by the TechSprint 2027 team' },
   { date: '2027-05-08', end: '2027-05-09', label: 'Online hackathon', color: 'red' },
   { date: '2027-06-05', end: '2027-07-25', label: 'Infinite 2027', color: 'blue', note: 'Probable dates: weekends' }

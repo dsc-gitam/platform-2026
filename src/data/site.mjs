@@ -89,7 +89,7 @@ export const typeLabels = { meetup: 'Meetup', workshop: 'Workshop', studyjam: 'S
 
 export const updates = [
   { id: 'u1', pinned: true, date: '2026-11-18', tag: 'Announcement', color: 'blue', title: 'We\'re back. The club launches on 14 December.', body: 'GDG GITAM is being rebuilt from the ground up, with students, for students. The full 2026–27 calendar is on the Events page.' },
-  { id: 'u2', pinned: false, date: '2026-11-16', tag: 'Applications', color: 'red', title: 'Recruitments are open until 30 December', body: 'Member, volunteer or core team: seven roles, no gatekeeping. If you have energy and curiosity, apply. We will help with the rest.' },
+  { id: 'u2', pinned: false, date: '2026-11-16', tag: 'Applications', color: 'red', title: 'Recruitments are open 14–30 December', body: 'Our first event of the reboot. Member, volunteer or core team: seven roles, no gatekeeping. If you have energy and curiosity, apply. We will help with the rest.' },
   // { id: 'u3', pinned: false, date: '2026-11-12', tag: 'Opportunity', color: 'green', title: 'Call for speakers: share what you learned', body: 'Built something? Cracked an internship? 20 minutes on stage is all it takes.' },
   { id: 'u4', pinned: false, date: '2026-11-08', tag: 'Resource', color: 'yellow', title: 'Starter pack: free Google learning links', body: 'Codelabs, Skills Boost and roadmaps, curated by the team for complete beginners.' }
 ];
@@ -183,7 +183,7 @@ export const expectations = {
 export const faqs = [
   // Getting started
   { cat: 'Getting started', q: 'Do I need to know coding to join?', a: 'No. Most of our events start from zero. There are also design, content, events, research and community roles that need no code at all.' },
-  { cat: 'Getting started', q: 'When do recruitments close?', a: 'Recruitments are open until 30 December 2026. Apply as a member, volunteer or core team from the Join page. It takes a couple of minutes.' },
+  { cat: 'Getting started', q: 'When do recruitments close?', a: 'Recruitments are our first event: they open on 14 December and close on 30 December 2026. Apply as a member, volunteer or core team from the Join page. It takes a couple of minutes.' },
   { cat: 'Getting started', q: 'Is it free?', a: 'Yes. Membership and almost all events are free for GITAM students.' },
   { cat: 'Getting started', q: 'I am not from GITAM. Can I attend?', a: 'Some events are open to other colleges. Each event page says who can register.' },
   { cat: 'Getting started', q: 'Is this only for CSE and IT students?', a: 'No. All branches are welcome. Design, media, writing, research, operations and community work matter as much as code, and every domain has a beginner path.' },
