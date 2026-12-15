@@ -17,7 +17,7 @@ export const legacyStory = (tint = false) => `
   </div>
 </section>`;
 
-export const milestoneStrip = () => `<div class="gallery-strip milestones reveal">${milestones.map(m => photo(m.year + ' · ' + m.label, m.color, '', m.src).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}</div>`;
+export const milestoneStrip = () => `<div class="gallery-strip milestones reveal">${milestones.map(m => photo(m.year ? m.year + ' · ' + m.label : m.label, m.color, '', m.src).replace('<figure', '<figure data-lightbox tabindex="0"')).join('')}</div>`;
 
 export const legacyMilestones = (tint = false) => `
 <section class="section${tint ? ' tint' : ''}" id="milestones">
@@ -25,7 +25,7 @@ export const legacyMilestones = (tint = false) => `
     <div class="section-head reveal">
       <p class="eyebrow"><i class="dot"></i>Milestones</p>
       <h2>The moments that <span class="hl">mattered</span>.</h2>
-      <p>From DevFest 22 to WOW 24 and DevFest 2025, the events people still talk about. Click a photo to enlarge.</p>
+      <p>From DevFest 22 to WOW 24, TechSprint and DevFest 2025, the events people still talk about. Click a photo to enlarge.</p>
     </div>
     ${milestoneStrip()}
   </div>

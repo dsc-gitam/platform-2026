@@ -151,7 +151,7 @@ export const milestones = [
   { id: 'm1', year: '2022', color: 'yellow', label: 'DevFest 22: the whole crew', size: 'sq', src: 'assets/gallery/devfest22-group.jpg' },
   { id: 'm2', year: '2022', color: 'green', label: 'DevFest 22 main stage', size: 'sq', src: 'assets/gallery/devfest22-stage.jpg' },
   { id: 'm3', year: '2024', color: 'red', label: 'WOW 24: our first flagship event', size: 'sq', src: 'assets/gallery/wow24-team.jpg' },
-  { id: 'm4', year: '2024', color: 'blue', label: 'WOW 24 organisers', size: 'sq', src: 'assets/gallery/wow24-selfie.jpg' },
+  { id: 'm4', year: '', color: 'blue', label: 'TechSprint hackathon', size: 'sq', src: 'assets/gallery/techsprint.jpg' },
   { id: 'm5', year: '2025', color: 'yellow', label: 'DevFest 2025, Vizag', size: 'sq', src: 'assets/gallery/devfest25-group.jpg' }
 ];
 
@@ -168,7 +168,14 @@ export const gallery = [
   { id: 'g9', color: 'green', label: 'Lighting the lamp', size: 'sq', src: 'assets/gallery/lamp-lighting.jpg' },
   { id: 'g10', color: 'red', label: 'Team photo', size: 'wide', src: 'assets/gallery/big-group.jpg' },
   { id: 'g11', color: 'blue', label: 'Live demo walk-through', size: 'sq', src: 'assets/gallery/live-demo.jpg' },
-  { id: 'g12', color: 'yellow', label: 'Volunteers at the desk', size: 'sq', src: 'assets/gallery/volunteer-desk.jpg' }
+  { id: 'g12', color: 'yellow', label: 'Volunteers at the desk', size: 'sq', src: 'assets/gallery/volunteer-desk.jpg' },
+  { id: 'g13', color: 'red', label: 'Hello from the team', size: 'wide', src: 'assets/gallery/hello-wall.jpg' },
+  { id: 'g14', color: 'blue', label: 'Evening conversations', size: 'sq', src: 'assets/gallery/evening-chat.jpg' },
+  { id: 'g15', color: 'yellow', label: 'Certificate handover', size: 'sq', src: 'assets/gallery/certificate-handover.jpg' },
+  { id: 'g16', color: 'green', label: 'Whiteboard session', size: 'sq', src: 'assets/gallery/whiteboard.jpg' },
+  { id: 'g17', color: 'red', label: 'Brainstorming around one table', size: 'tall', src: 'assets/gallery/table-brainstorm.jpg' },
+  { id: 'g18', color: 'blue', label: 'Speaker session', size: 'wide', src: 'assets/gallery/speaker-session.jpg' },
+  { id: 'g19', color: 'yellow', label: 'Sticker swap', size: 'sq', src: 'assets/gallery/sticker-swap.jpg' }
 ];
 
 export const roadmap = [
