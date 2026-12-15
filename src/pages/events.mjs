@@ -1,4 +1,5 @@
 import { events, typeLabels, site } from '../data/site.mjs';
+import { academicCalendar } from '../sections/calendar.mjs';
 import { registerModal } from '../sections/register.mjs';
 import { speakerRow, eventPage, esc, dateParts, fmtDate, pageHero, ctaBand, arrow, sample } from '../lib.mjs';
 
@@ -47,7 +48,7 @@ ${pageHero({ eyebrow: 'Events', title: 'Show up once. <span class="hl">See what 
       ${Object.entries(typeLabels).map(([k, v]) => `<button class="chip" data-filter="${k}" aria-pressed="false">${v}</button>`).join('')}
     </div>
     <div id="ev-list">${upcoming.map(card).join('')}</div>
-    <p class="empty" id="ev-empty" hidden>Nothing here yet. Check back soon, or <a class="link" href="join.html#suggest">suggest a session</a>.</p>
+    <p class="empty" id="ev-empty"${upcoming.length ? ' hidden' : ''}>${upcoming.length ? 'Nothing here yet' : 'Our first events are being scheduled. The year is already mapped out in the calendar below'}. Check back soon, or <a class="link" href="join.html#suggest">suggest a session</a>.</p>
     <div class="card c-blue reveal" style="margin-top:30px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
       <div><h3 style="margin:0 0 4px">Never miss one</h3><p style="margin:0">Get event alerts by email, or on the <a class="link" href="community.html">community board</a>.</p></div>
       <form class="sub-form" data-form="subscribe" style="margin:0" novalidate><label class="sr" for="ev-email">Email</label><input id="ev-email" type="email" name="email" placeholder="you@example.com" required><input type="hidden" name="source" value="events"><button class="btn btn-ink btn-sm" type="submit">Notify me</button><p class="form-done" role="status" hidden>You're in!</p></form>
@@ -55,12 +56,14 @@ ${pageHero({ eyebrow: 'Events', title: 'Show up once. <span class="hl">See what 
   </div>
 </section>
 
-<section class="section tint" id="past">
+${academicCalendar(true)}
+
+${past.length ? `<section class="section" id="past">
   <div class="container">
-    <div class="section-head reveal"><p class="eyebrow"><i class="dot"></i>Past events ${sample()}</p><h2>What we have <span class="hl">already</span> done.</h2></div>
+    <div class="section-head reveal"><p class="eyebrow"><i class="dot"></i>Past events</p><h2>What we have <span class="hl">already</span> done.</h2></div>
     ${past.map(pastCard).join('')}
   </div>
-</section>
+</section>` : ''}
 
 ${ctaBand({ title: 'Have an idea for a session?', text: 'Want to learn (or teach) something we are not running? Tell us. The best events started as a suggestion.', primary: ['join.html#suggest', 'Suggest a session'], secondary: ['join.html#speaker', 'Speak at an event'] })}
 

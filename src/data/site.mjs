@@ -82,90 +82,14 @@ export const team = {
 
 team.openRoles = team.structure.filter(r => r.filled < r.headcount).map(r => ({ id: r.id, title: r.title, color: r.color, desc: r.does, open: r.headcount - r.filled }));
 
-// Placeholder speaker until one is confirmed.
-const tba = (role) => [{ name: 'Speaker to be announced', role, tba: true, color: 'blue' }];
-
-export const events = [
-  {
-    id: 'reboot-kickoff', status: 'upcoming', speakerLabel: 'Hosted by', speakers: [...team.organizers.map(o => ({ name: o.name, role: o.role, photo: o.photo, color: o.color })), { name: team.mentor.name, role: 'Faculty Advisor', photo: team.mentor.photo, color: team.mentor.color }], type: 'meetup', color: 'blue', title: 'Reboot: GDG GITAM Kickoff', date: '2026-12-05', time: '10:00', end: '13:00', venue: 'Seminar Hall (placeholder)', seats: 200, free: true,
-    blurb: 'The relaunch. Meet the team, see the plan for the next 12 months, try live demos and pick your first path.', tags: ['Beginner friendly', 'Free snacks']
-  },
-  // {
-  //   id: 'android-101', status: 'upcoming', speakers: tba('Android / Kotlin trainer'), type: 'workshop', color: 'green', title: 'Android 101: Your first app in Kotlin', date: '2026-12-12', time: '14:00', end: '17:00', venue: 'CS Lab 3 (placeholder)', seats: 60, free: true,
-  //   blurb: 'Bring a laptop. Leave with a real app on your phone. No prior experience needed.', tags: ['Hands-on', 'Laptop needed']
-  // },
-  // {
-  //   id: 'gemini-study-jam', status: 'upcoming', speakers: tba('Gemini API mentor'), type: 'studyjam', color: 'red', title: 'Study Jam: Build with the Gemini API', date: '2027-01-09', time: '11:00', end: '14:00', venue: 'Innovation Lab (placeholder)', seats: 80, free: true,
-  //   blurb: 'Guided codelabs in small groups. Go from "what is a prompt" to a tiny AI-powered tool.', tags: ['AI', 'Guided']
-  // },
-  // {
-  //   id: 'web-jam-24', status: 'upcoming', speakers: tba('Mentors & judges'), type: 'hackathon', color: 'yellow', title: 'Web Jam: 24-hour mini hackathon', date: '2027-01-23', time: '09:00', end: '09:00', venue: 'Main Block (placeholder)', seats: 120, free: true,
-  //   blurb: 'Teams of 3–4, one theme, one night. Mentors on call, snacks on tap, demos at sunrise.', tags: ['Teams', 'Prizes']
-  // },
-  // {
-  //   id: 'campus-to-company', status: 'upcoming', speakers: tba('GITAM alum · guest speaker'), type: 'talk', color: 'blue', title: 'Talk: From campus to Google (guest speaker)', date: '2027-02-06', time: '16:00', end: '17:30', venue: 'Auditorium (placeholder)', seats: 300, free: true,
-  //   blurb: 'A graduate\'s honest story — the rejections, the projects that mattered, and what they would do again.', tags: ['Career', 'Q&A']
-  // },
-  // {
-  //   id: 'design-sprint', status: 'upcoming', speakers: tba('Product design mentor'), type: 'workshop', color: 'red', title: 'Design Sprint: Idea to clickable prototype', date: '2027-02-20', time: '10:00', end: '16:00', venue: 'Design Studio (placeholder)', seats: 50, free: true,
-  //   blurb: 'Pick a real campus problem, sketch it, prototype it in Figma, and test it with strangers by lunch.', tags: ['Design', 'Hands-on']
-  // },
-  // Past
-  {
-    id: 'past-devfest', status: 'past', type: 'talk', color: 'blue', title: 'DevFest GITAM 2025', date: '2025-11-15', time: '09:30', end: '17:00', venue: 'Main Auditorium', attendees: '400+',
-    blurb: 'A full-day community conference with talks and demos.',
-    speakers: [
-      { name: 'Placeholder Speaker', role: 'Google Developer Expert · Keynote', color: 'blue' },
-      { name: 'Placeholder Speaker', role: 'Android Engineer · Talk', color: 'green' },
-      { name: 'Placeholder Speaker', role: 'AI Researcher · Talk', color: 'red' }
-    ],
-    about: ['DevFest GITAM brought the campus together for a full day of talks, live demos and hallway conversations. Students from every branch sat in the same room as engineers who ship Google-scale products.',
-      'The day ran in three tracks: Web & Cloud, Mobile, and AI. Every talk had a beginner-friendly warm-up so nobody was lost in the first five minutes.'],
-    takeaways: ['Modern web and mobile stacks are far more approachable than they look from outside.', 'You do not need permission to start: three students demoed projects they built in a weekend.', 'The best career advice of the day: build in public and ask for feedback early.', 'AI tools help most when you already understand the fundamentals.'],
-    resources: [{ label: 'Slide decks (all talks)', url: '', kind: 'slides' }, { label: 'Starter repo for the live demos', url: '', kind: 'code' }, { label: 'Google Developers learning paths', url: 'https://developers.google.com/learn', kind: 'link' }],
-    recording: { youtubeId: '', note: 'The full recording will be published here.' },
-    photos: [{ label: 'Keynote on the main stage', color: 'blue', size: 'wide' }, { label: 'Full house in the auditorium', color: 'yellow', size: 'sq' }, { label: 'Demo booths', color: 'green', size: 'sq' }, { label: 'Speaker panel', color: 'red', size: 'tall' }, { label: 'Hallway conversations', color: 'blue', size: 'sq' }, { label: 'Volunteers at registration', color: 'yellow', size: 'wide' }],
-    // Post-event details. The Documentation team fills these in; anything left empty is simply left out of the report.
-    ready: true,
-    report: {
-      stats: [{ label: 'Registrations', value: '520' }, { label: 'Attended', value: '400+' }, { label: 'Speakers', value: '3' }, { label: 'Feedback score', value: '4.6 / 5' }],
-      highlights: ['Three parallel tracks ran on time, with a beginner warm-up before each talk.', 'Three student projects were demoed live on the main stage.', 'The volunteer cohort handled registration for 400+ guests with no queue longer than ten minutes.'],
-      feedback: [{ quote: 'The first conference where I understood every talk.', by: 'Placeholder attendee, 2nd year' }, { quote: 'I left with a project idea and three new friends.', by: 'Placeholder attendee, 1st year' }],
-      thanks: 'Thank you to the faculty advisor, the volunteer cohort, our speakers and GITAM for hosting us.',
-      preparedBy: 'Documentation & Reports team'
-    }
-  },
-  {
-    id: 'past-cloud-jam', status: 'past', type: 'studyjam', color: 'green', title: 'Cloud Study Jam', date: '2025-09-20', time: '14:00', end: '17:00', venue: 'CS Lab', attendees: '120',
-    blurb: 'Hands-on Google Cloud skills, completed in small crews.',
-    speakers: [{ name: 'Placeholder Mentor', role: 'Cloud Engineer · Lead facilitator', color: 'green' }],
-    about: ['A guided, hands-on afternoon where small crews worked through Google Cloud codelabs together, with mentors walking between tables.', 'No slides marathon: a short intro, then everyone deployed something real.'],
-    takeaways: ['Deploying a first app to the cloud takes an afternoon, not a semester.', 'Working in crews of three kept everyone unstuck.', 'Skill badges are a great, free way to show progress.'],
-    resources: [{ label: 'Codelab links used in the session', url: '', kind: 'link' }, { label: 'Cloud cheat sheet (1 page)', url: '', kind: 'slides' }],
-    recording: { youtubeId: '', note: 'The session recording will be published here.' },
-    photos: [{ label: 'Crews working through codelabs', color: 'green', size: 'wide' }, { label: 'Mentor helping a crew', color: 'blue', size: 'sq' }, { label: 'Deploy day success', color: 'yellow', size: 'sq' }, { label: 'Lab wide shot', color: 'red', size: 'wide' }],
-    ready: false,
-    report: {}
-  },
-  {
-    id: 'past-hack', status: 'past', type: 'hackathon', color: 'yellow', title: 'Solution Challenge Sprint', date: '2025-03-08', time: '09:00', end: '21:00', venue: 'Innovation Lab', attendees: '90',
-    blurb: 'Teams built for UN goals using Google tech.',
-    speakers: [{ name: 'Placeholder Mentor', role: 'Solution Challenge mentor', color: 'yellow' }, { name: 'Placeholder Judge', role: 'Industry judge', color: 'red' }],
-    about: ['A one-day sprint where teams picked a UN Sustainable Development Goal and built a working prototype with Google technologies.', 'Mentors were on call all day and every team demoed to a small panel at the end.'],
-    takeaways: ['Scope small: the strongest demos did one thing well.', 'Pick a real problem you can describe in one sentence.', 'Design and storytelling mattered as much as code in the final demos.'],
-    resources: [{ label: 'Solution Challenge guide', url: 'https://developers.google.com/community/gdsc-solution-challenge', kind: 'link' }, { label: 'Demo templates', url: '', kind: 'slides' }],
-    recording: { youtubeId: '', note: 'Demo recordings will be published here.' },
-    photos: [{ label: 'Teams planning', color: 'yellow', size: 'sq' }, { label: 'Late-afternoon build', color: 'blue', size: 'wide' }, { label: 'Demo to the panel', color: 'red', size: 'sq' }, { label: 'Winning team', color: 'green', size: 'tall' }],
-    ready: false,
-    report: {}
-  }
-];
+// No events are seeded: real ones are created in Admin → Events and published from there (they arrive as src/data/generated/events.json).
+export const events = [];
 
 export const typeLabels = { meetup: 'Meetup', workshop: 'Workshop', studyjam: 'Study Jam', hackathon: 'Hackathon', talk: 'Talk' };
 
 export const updates = [
-  { id: 'u1', pinned: true, date: '2026-11-18', tag: 'Announcement', color: 'blue', title: 'We\'re back. Reboot kickoff is on 5 December.', body: 'GDG GITAM is being rebuilt from the ground up, with students, for students. Registrations open now.' },
-  { id: 'u2', pinned: false, date: '2026-11-16', tag: 'Applications', color: 'red', title: 'Core team applications are open', body: 'Seven roles, no gatekeeping. If you have energy and curiosity, apply — we will help with the rest.' },
+  { id: 'u1', pinned: true, date: '2026-11-18', tag: 'Announcement', color: 'blue', title: 'We\'re back. The club launches on 14 December.', body: 'GDG GITAM is being rebuilt from the ground up, with students, for students. The full 2026–27 calendar is on the Events page.' },
+  { id: 'u2', pinned: false, date: '2026-11-16', tag: 'Applications', color: 'red', title: 'Recruitments are open until 30 December', body: 'Member, volunteer or core team: seven roles, no gatekeeping. If you have energy and curiosity, apply. We will help with the rest.' },
   // { id: 'u3', pinned: false, date: '2026-11-12', tag: 'Opportunity', color: 'green', title: 'Call for speakers: share what you learned', body: 'Built something? Cracked an internship? 20 minutes on stage is all it takes.' },
   { id: 'u4', pinned: false, date: '2026-11-08', tag: 'Resource', color: 'yellow', title: 'Starter pack: free Google learning links', body: 'Codelabs, Skills Boost and roadmaps, curated by the team for complete beginners.' }
 ];
@@ -192,11 +116,11 @@ export const domains = [
 ];
 
 export const timeline = [
-  { year: '20XX', color: 'blue', title: 'The first spark', text: 'Placeholder — a handful of students and a faculty mentor start the chapter.' },
-  { year: '20XX', color: 'red', title: 'First flagship event', text: 'Placeholder — the first big workshop fills the room and then some.' },
-  { year: '20XX', color: 'yellow', title: 'DevFest & beyond', text: 'Placeholder — DevFest, hackathons and study jams become campus fixtures.' },
-  { year: '20XX', color: 'green', title: 'Quiet years', text: 'Placeholder — the team graduates, momentum fades and the club goes dormant.' },
-  { year: '2026', color: 'blue', title: 'Reboot', text: 'A new crew steps up to rebuild it — not for numbers, for impact.' }
+  { year: '2017', color: 'blue', title: 'The first spark', text: 'GDG First Spark: the chapter begins at GITAM, and a student community around Google technologies starts to form.' },
+  { year: '2022', color: 'yellow', title: 'DevFest begins', text: 'DevFest comes to campus for the first time and becomes a fixture of the club\'s year.' },
+  { year: '2024', color: 'red', title: 'First flagship event: WOW', text: 'WOW is our first flagship event, and the largest thing the club had attempted so far.' },
+  { year: '2025', color: 'green', title: 'A quiet year', text: 'The club goes quiet. The community is still here, waiting for someone to pick it back up.' },
+  { year: '2026', color: 'blue', title: 'Reboot: 14 December', text: 'A new crew steps up and relaunches the club on 14 December. Not for numbers, for impact.' }
 ];
 
 export const achievements = [
@@ -238,7 +162,7 @@ export const gallery = [
 ];
 
 export const roadmap = [
-  { q: 'Q1', months: 'Dec – Feb', title: 'Reboot', color: 'blue', goals: ['Relaunch with the kickoff event', 'Run 6 events, each with a beginner track', 'Reach 150 active members, not just sign-ups', 'Open the community board and onboarding path'] },
+  { q: 'Q1', months: 'Dec – Feb', title: 'Reboot', color: 'blue', goals: ['Relaunch on 14 December and run the recruitment drive', 'Run 6 events, each with a beginner track', 'Reach 150 active members, not just sign-ups', 'Open the community board and onboarding path'] },
   { q: 'Q2', months: 'Mar – May', title: 'Build', color: 'red', goals: ['Launch project squads across 4 domains', 'First campus hackathon with external judges', 'Mentor-a-junior programme begins', 'Publish 10 member-built projects'] },
   { q: 'Q3', months: 'Jun – Aug', title: 'Grow', color: 'yellow', goals: ['Summer bootcamps and open-source month', 'Collaborate with 3 other campus clubs', 'Train the next batch of core team leads', 'Join forces with nearby GDG chapters'] },
   { q: 'Q4', months: 'Sep – Nov', title: 'Shine', color: 'green', goals: ['Host DevFest GITAM', 'Demo day for every squad', 'Alumni talk series and placements corner', 'Handover to a bigger, stronger team'] }
@@ -259,6 +183,7 @@ export const expectations = {
 export const faqs = [
   // Getting started
   { cat: 'Getting started', q: 'Do I need to know coding to join?', a: 'No. Most of our events start from zero. There are also design, content, events, research and community roles that need no code at all.' },
+  { cat: 'Getting started', q: 'When do recruitments close?', a: 'Recruitments are open until 30 December 2026. Apply as a member, volunteer or core team from the Join page. It takes a couple of minutes.' },
   { cat: 'Getting started', q: 'Is it free?', a: 'Yes. Membership and almost all events are free for GITAM students.' },
   { cat: 'Getting started', q: 'I am not from GITAM. Can I attend?', a: 'Some events are open to other colleges. Each event page says who can register.' },
   { cat: 'Getting started', q: 'Is this only for CSE and IT students?', a: 'No. All branches are welcome. Design, media, writing, research, operations and community work matter as much as code, and every domain has a beginner path.' },

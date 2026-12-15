@@ -6,7 +6,7 @@ export const legacyStory = (tint = false) => `
 <section class="section${tint ? ' tint' : ''}" id="our-story">
   <div class="container split">
     <div class="reveal">
-      <p class="eyebrow"><i class="dot"></i>Our story ${sample()}</p>
+      <p class="eyebrow"><i class="dot"></i>Our story</p>
       <h2>From a handful of students to a campus <span class="hl">movement</span>.</h2>
       <p class="lead">Clubs fade when the people who held them together graduate. Ours did too. But what they built, the skills, friendships and careers, did not.</p>
       <p>We are bringing it back with a simple belief: a club should outlive its batch. So we are building habits, documentation and a mentoring chain, not just events.</p>

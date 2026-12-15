@@ -27,7 +27,7 @@ const panel = (id, color, title, intro, form, aside) => `
 </div>`;
 
 const body = `
-${pageHero({ eyebrow: 'Join', title: 'Pick how you want to <span class="hl">show up</span>.', lead: 'One page, five ways in. Start small as a member, or raise your hand for something bigger. You can always level up later.', color: 'red' })}
+${pageHero({ eyebrow: 'Join', title: 'Pick how you want to <span class="hl">show up</span>.', lead: 'One page, five ways in. Start small as a member, or raise your hand for something bigger. You can always level up later. <b>Recruitments close on 30 December.</b>', color: 'red' })}
 
 <section class="section">
   <div class="container">
