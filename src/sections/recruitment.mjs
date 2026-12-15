@@ -4,7 +4,9 @@ import { launchDate, recruitmentEnds } from '../data/calendar.mjs';
 import { dateParts, arrow } from '../lib.mjs';
 
 const recStart = dateParts(launchDate), recEnd = dateParts(recruitmentEnds);
-export const recruitmentCard = `
+// The daily rebuild flips this off after the deadline, which removes the card and the home tile.
+export const recruiting = new Date().toISOString().slice(0, 10) <= recruitmentEnds;
+export const recruitmentCard = !recruiting ? '' : `
 <article class="card event c-blue reveal" id="recruitments">
   <div class="date-block"><b>${recStart.d}</b><span>${recStart.mon} ${recStart.y}</span></div>
   <div>

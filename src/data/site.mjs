@@ -82,8 +82,18 @@ export const team = {
 
 team.openRoles = team.structure.filter(r => r.filled < r.headcount).map(r => ({ id: r.id, title: r.title, color: r.color, desc: r.does, open: r.headcount - r.filled }));
 
-// No events are seeded: real ones are created in Admin → Events and published from there (they arrive as src/data/generated/events.json).
-export const events = [];
+// Seeded events (deno task seed imports these into the database). Further events are created in Admin → Events and published
+// from there (they arrive as src/data/generated/events.json, which replaces this list). The day-by-day curriculum for
+// multi-day courses lives in src/data/courses.mjs, keyed by the event id.
+export const events = [
+  {
+    id: 'cloud-bootcamp', status: 'upcoming', type: 'workshop', color: 'blue', title: 'Google Cloud Bootcamp',
+    date: '2026-12-22', time: '16:00', end: '18:00', venue: 'Bootcamp Room #2, VDC', seats: 100, free: true,
+    speakers: [{ name: 'Trainer to be announced', role: 'Google Cloud', tba: true, color: 'blue' }],
+    blurb: 'Eight daily sessions, 22–30 December: cloud fundamentals, data and storage, compute, security, serverless backends with Node.js and Prisma, Firebase, and DevOps. Beginners welcome.',
+    tags: ['8 sessions', 'Hands-on', 'Beginner friendly']
+  }
+];
 
 export const typeLabels = { meetup: 'Meetup', workshop: 'Workshop', studyjam: 'Study Jam', hackathon: 'Hackathon', talk: 'Talk' };
 
