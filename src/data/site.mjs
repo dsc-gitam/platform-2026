@@ -170,7 +170,7 @@ export const gallery = [
   { id: 'g11', color: 'blue', label: 'Live demo walk-through', size: 'sq', src: 'assets/gallery/live-demo.jpg' },
   { id: 'g12', color: 'yellow', label: 'Volunteers at the desk', size: 'sq', src: 'assets/gallery/volunteer-desk.jpg' },
   { id: 'g13', color: 'red', label: 'Hello from the team', size: 'wide', src: 'assets/gallery/hello-wall.jpg' },
-  { id: 'g14', color: 'blue', label: 'Evening conversations', size: 'sq', src: 'assets/gallery/evening-chat.jpg' },
+  { id: 'g14', color: 'blue', label: 'Conversation with a Googler', size: 'sq', src: 'assets/gallery/evening-chat.jpg' },
   { id: 'g15', color: 'yellow', label: 'Certificate handover', size: 'sq', src: 'assets/gallery/certificate-handover.jpg' },
   { id: 'g16', color: 'green', label: 'Whiteboard session', size: 'sq', src: 'assets/gallery/whiteboard.jpg' },
   { id: 'g17', color: 'red', label: 'Brainstorming around one table', size: 'tall', src: 'assets/gallery/table-brainstorm.jpg' },
