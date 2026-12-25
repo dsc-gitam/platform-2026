@@ -88,9 +88,9 @@ team.openRoles = team.structure.filter(r => r.filled < r.headcount).map(r => ({ 
 export const events = [
   {
     id: 'cloud-bootcamp', status: 'upcoming', type: 'workshop', color: 'blue', title: 'Google Cloud Bootcamp',
-    date: '2026-12-22', time: '15:00', end: '17:00', venue: 'Bootcamp Room #2, VDC', seats: 100, free: true,
+    date: '2027-01-04', time: '15:00', end: '17:00', venue: 'Bootcamp Room #2, VDC', seats: 100, free: true,
     speakers: [{ name: team.mentor.name, role: 'Trainer · Faculty Advisor & Chapter Mentor', photo: team.mentor.photo, color: 'yellow' }],
-    blurb: 'Eight daily sessions, 22–30 December: cloud fundamentals, data and storage, compute, security, serverless backends with Node.js and Prisma, Firebase, and DevOps. Beginners welcome.',
+    blurb: 'Eight daily sessions, 4–8 and 18–20 January: cloud fundamentals, data and storage, compute, security, serverless backends with Node.js and Prisma, Firebase, and DevOps. Beginners welcome.',
     tags: ['8 sessions', 'Hands-on', 'Beginner friendly']
   }
 ];
