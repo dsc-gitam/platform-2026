@@ -40,9 +40,10 @@
 
   G.authReady.then((a) => {
     auth = a; loadSeats();
-    // Deep link: events.html#event-id highlights the card
-    if (location.hash && byId[location.hash.slice(1)]) {
-      const el = document.getElementById(location.hash.slice(1)); el && el.scrollIntoView({ block: 'center' });
+    // Deep link: events.html#event-id highlights the card (a trailing ?register is handled by register.js)
+    const id = location.hash.slice(1).split('?')[0];
+    if (byId[id]) {
+      const el = document.getElementById(id); el && el.scrollIntoView({ block: 'center' });
       el && el.animate([{ boxShadow: '5px 5px 0 #4285F4' }, { boxShadow: '5px 5px 0 #1D1B26' }], { duration: 1400 });
     }
   });

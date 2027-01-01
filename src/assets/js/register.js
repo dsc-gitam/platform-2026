@@ -147,8 +147,16 @@
   });
   $('#add-cal').addEventListener('click', () => current && downloadICS(current));
 
+  // Shareable link: events.html#event-id?register opens the dialog for that event
+  function openFromLink() {
+    const [id, action] = location.hash.slice(1).split('?');
+    if (action === 'register') open(id); // unknown or past ids are ignored by open()
+  }
+  window.addEventListener('hashchange', openFromLink);
+
   G.authReady.then((a) => {
     auth = a; if (a && a.enabled) form.dataset.manual = '1';
     if (a && a.enabled) a.on(() => { if (modal.classList.contains('open') && !wrap.hidden && current) decide(); });
+    openFromLink(); // after auth is known, so the dialog shows the right version
   });
 })();
