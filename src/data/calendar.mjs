@@ -6,7 +6,7 @@ export const launchDate = '2026-12-14';        // the club relaunches, and recru
 export const recruitmentEnds = '2026-12-30';   // recruitments close at the end of this day
 
 export const calendarTracks = {
-  cloud:    { label: 'Google Cloud Bootcamp', color: '#4285F4', note: 'Eight daily sessions' },
+  cloud:    { label: 'Cloud 101: Zero to Hero', color: '#4285F4', note: 'Eight daily sessions' },
   web:      { label: 'Web',                   color: '#34A853', note: 'Workshop sessions' },
   flutter:  { label: 'Flutter',               color: '#12B5CB', note: 'Workshop sessions' },
   genai:    { label: 'Gen AI',                color: '#A142F4', note: 'Workshop sessions' },
@@ -37,7 +37,7 @@ export const calendarDays = {
 export const keyDates = [
   { date: '2026-12-14', end: '2026-12-30', label: 'Recruitments (first event)', color: 'blue', note: 'Open from the club launch on 14 Dec' },
   { date: '2026-12-24', label: 'Christmas event', color: 'green' },
-  { date: '2027-01-08', end: '2027-01-22', label: 'Google Cloud Bootcamp', color: 'blue', note: '8 daily sessions · Bootcamp Room #2, VDC' },
+  { date: '2027-01-08', end: '2027-01-22', label: 'Cloud 101: Zero to Hero', color: 'blue', note: '8 daily sessions · Bootcamp Room #2, VDC' },
   { date: '2027-02-20', end: '2027-02-21', label: 'TechSprint hackathon', color: 'yellow', note: 'Organised by the TechSprint 2027 team' },
   { date: '2027-05-08', end: '2027-05-09', label: 'Online hackathon', color: 'red' },
   { date: '2027-06-05', end: '2027-07-25', label: 'Infinite 2027', color: 'blue', note: 'Probable dates: weekends' }

@@ -48,7 +48,7 @@ const page = ([id, c]) => {
   </div>
 </section>
 
-${ctaBand({ title: 'Reserve your seat.', text: 'Free, hands-on and beginner friendly. Register once and your ticket covers the bootcamp.', primary: ['events.html#' + id, 'Register'], secondary: ['events.html#calendar', 'See the full calendar'] })}
+${ctaBand({ title: 'Reserve your seat.', text: 'Free, hands-on and beginner friendly. Register once and your ticket covers every session.', primary: ['events.html#' + id, 'Register'], secondary: ['events.html#calendar', 'See the full calendar'] })}
 `;
   return {
     path: coursePage(id), nav: 'events', title: c.title,

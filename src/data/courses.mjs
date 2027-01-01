@@ -5,7 +5,7 @@ import { calendarDays } from './calendar.mjs';
 
 export const courses = {
   'cloud-bootcamp': {
-    title: 'Google Cloud Bootcamp',
+    title: 'Cloud 101: Zero to Hero',
     lead: 'Eight daily sessions that take you from "what is the cloud?" to deploying a real backend on Google Cloud and Firebase. Built for beginners, useful for everyone.',
     track: 'cloud',            // dates come from calendarDays.cloud, in order: Day 1 = first date, and so on
     venue: 'Bootcamp Room #2, VDC',
